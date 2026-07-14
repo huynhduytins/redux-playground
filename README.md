@@ -1,6 +1,7 @@
 # my playground with redux
 
 WHY REDUX?
+
 While there are many libs to solve state management issues in React app, I think Redux remains a top choice for large-scale applications. Despite its configuration is quite cumbrous, but it excels in several key areas:
 1. Strict architecture:
    it force data forces one-way data flow: View -> Action -> Reducer -> Store -> View (this constraint ensuring consistent, easy to track code across large development team.
